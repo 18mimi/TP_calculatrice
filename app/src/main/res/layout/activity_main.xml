@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Screen Area with Copy Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2.5"
+        android:orientation="vertical">
+        
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            
+            <TextView
+                android:id="@+id/tvScreen"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:gravity="end|bottom"
+                android:padding="24dp"
+                android:hint="0"
+                android:textColorHint="?attr/colorOnSurface"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="56sp"
+                android:fontFamily="sans-serif-light"
+                android:maxLines="1"
+                android:ellipsize="end"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="20sp"
+                app:autoSizeMaxTextSize="96sp"
+                app:autoSizeStepGranularity="2sp"/>
+                
+            <!-- Copy Button overlaid on top-left or top-right -->
+            <ImageButton
+                android:id="@+id/btnCopy"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="top|start"
+                android:layout_margin="8dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_save" 
+                app:tint="@color/copy_btn_tint"
+                android:contentDescription="Copy result" />
+                
+        </FrameLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="5"
+        android:orientation="vertical"
+        android:paddingTop="8dp">
+
+        <!-- Row 0: Reset, Del, Mod, Div -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnClear"
+                style="@style/CalcFnButton"
+                android:text="C" />
+
+            <Button
+                android:id="@+id/btnDel"
+                style="@style/CalcFnButton"
+                android:text="⌫" />
+
+            <Button
+                android:id="@+id/btnMod"
+                style="@style/CalcOpButton"
+                android:text="%" />
+
+            <Button
+                android:id="@+id/btnDiv"
+                style="@style/CalcOpButton"
+                android:text="/" />
+        </LinearLayout>
+
+        <!-- Row 1: 7, 8, 9, Mul -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn7"
+                style="@style/CalcNumButton"
+                android:text="7" />
+
+            <Button
+                android:id="@+id/btn8"
+                style="@style/CalcNumButton"
+                android:text="8" />
+
+            <Button
+                android:id="@+id/btn9"
+                style="@style/CalcNumButton"
+                android:text="9" />
+
+            <Button
+                android:id="@+id/btnMul"
+                style="@style/CalcOpButton"
+                android:text="x" />
+        </LinearLayout>
+
+        <!-- Row 2: 4, 5, 6, Minus -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn4"
+                style="@style/CalcNumButton"
+                android:text="4" />
+
+            <Button
+                android:id="@+id/btn5"
+                style="@style/CalcNumButton"
+                android:text="5" />
+
+            <Button
+                android:id="@+id/btn6"
+                style="@style/CalcNumButton"
+                android:text="6" />
+
+            <Button
+                android:id="@+id/btnMinus"
+                style="@style/CalcOpButton"
+                android:text="-" />
+        </LinearLayout>
+
+        <!-- Row 3: 1, 2, 3, Plus -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn1"
+                style="@style/CalcNumButton"
+                android:text="1" />
+
+            <Button
+                android:id="@+id/btn2"
+                style="@style/CalcNumButton"
+                android:text="2" />
+
+            <Button
+                android:id="@+id/btn3"
+                style="@style/CalcNumButton"
+                android:text="3" />
+
+            <Button
+                android:id="@+id/btnPlus"
+                style="@style/CalcOpButton"
+                android:text="+" />
+        </LinearLayout>
+
+        <!-- Row 4: Neg, 0, Dot, Equals -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnNeg"
+                style="@style/CalcNumButton"
+                android:text="+/-" />
+
+            <Button
+                android:id="@+id/btn0"
+                style="@style/CalcNumButton"
+                android:text="0" />
+
+            <Button
+                android:id="@+id/btnDot"
+                style="@style/CalcNumButton"
+                android:text="." />
+
+            <Button
+                android:id="@+id/btnEquals"
+                style="@style/CalcEqButton"
+                android:text="=" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- style pour les bouttons -->
+    <style name="CalcBaseButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">5dp</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">40dp</item>
+        <item name="android:elevation">0dp</item> 
+        <item name="android:stateListAnimator">@null</item> 
+        <item name="android:autoSizeTextType" tools:targetApi="26">uniform</item>
+        <item name="android:autoSizeMinTextSize" tools:targetApi="26">12sp</item>
+        <item name="android:autoSizeMaxTextSize" tools:targetApi="26">32sp</item>
+        <item name="android:autoSizeStepGranularity" tools:targetApi="26">2sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- bouton du type nombres (0-9, virgule, neg) -->
+    <style name="CalcNumButton" parent="CalcBaseButton">
+        <item name="backgroundTint">@color/number_bg</item>
+        <item name="android:textColor">@color/number_text</item>
+        <item name="rippleColor">@color/white</item> 
+    </style>
+
+    <!-- bouton du type operateur (+, -, *, /) -->
+    <style name="CalcOpButton" parent="CalcBaseButton">
+        <item name="backgroundTint">@color/tertiary</item>
+        <item name="android:textColor">@color/on_tertiary</item>
+        <item name="android:textStyle">normal</item>
+        <item name="rippleColor">#40000000</item>
+    </style>
+
+    <!-- bouton du type fonction (C, Del) -->
+    <style name="CalcFnButton" parent="CalcBaseButton">
+        <item name="backgroundTint">@color/secondary</item>
+        <item name="android:textColor">@color/on_secondary</item>
+        <item name="android:textSize">22sp</item>
+        <item name="rippleColor">#40000000</item>
+    </style>
+
+    <!-- bouton égale (=) -->
+    <style name="CalcEqButton" parent="CalcBaseButton">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="rippleColor">#40FFFFFF</item>
+    </style>
+</resources>
